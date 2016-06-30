@@ -1,0 +1,11 @@
+Welcome to the Timo wiki!
+
+This Application is used in the following parts:
+
+* Fragment
+* Tab viewer
+* Persian calendar
+* Sq-lite
+* Navigation drower
+* Alarm manager
+* notification
